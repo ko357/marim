@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مريم | عهد الأمان والسكينة</title>
+
+  <style>
+    :root {
+            --primary-pink: #ffc1cc;
+            --deep-rose: #d81b60;
+            --soft-gold: #e6be8a;
+            --bg-cream: #fff9fb;
+            --text-brown: #4e342e;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--text-brown);
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            text-align: right;
+            line-height: 1.8;
+        }
+
+        .fixed-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at center, #ffffff 0%, #fff0f3 100%);
+            z-index: -3;
+        }
+
+        .flower-falling {
+            position: fixed;
+            top: -50px;
+            pointer-events: none;
+            z-index: -1;
+            font-size: 22px;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            box-sizing: border-box;
+        }
+
+        .romantic-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            border-radius: 40px 10px 40px 10px;
+            padding: 45px 25px;
+            box-shadow: 0 15px 40px rgba(216, 27, 96, 0.08);
+            width: 100%;
+            max-width: 420px;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+            position: relative;
+        }
+
+        .romantic-card.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        h2 {
+            font-family: 'Aref Ruqaa', serif;
+            font-size: 2.4rem;
+            color: var(--deep-rose);
+            margin-bottom: 25px;
+            text-align: center;
+            display: block;
+        }
+
+        p {
+            font-size: 1.3rem;
+            color: #5d4037;
+            text-align: center;
+            font-weight: 300;
+        }
+
+        .heart-progress {
+            position: fixed;
+            top: 0; right: 0; height: 5px;
+            background: var(--deep-rose);
+            z-index: 1000;
+            transition: width 0.1s;
+        }
+
+        .icon-box {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            display: block;
+            text-align: center;
+        }
+
+        .number-tag {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            font-size: 1.2rem;
+            opacity: 0.3;
+            font-family: 'Amiri', serif;
+        }
+  </style>
+
+  
+</head>
+<body>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600&family=Amiri:ital,wght@0,400;1,700&family=Aref+Ruqaa:wght@400;700&family=Lateef&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+
+
+
+    <div class="heart-progress" id="progress"></div>
+    <div class="fixed-bg"></div>
+
+    <!-- 1 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١</span>
+            <span class="icon-box">🌸</span>
+            <h2>مريم</h2>
+            <p>مريم… الاسم ده لوحده يهدّى القلب. لما أقول اسمك، بحس الدنيا ساكتة حوالىّ. المكان ده معمول مخصوص علشانك، علشان كل مرة تيجى فيه تحسى إنك آمنة، مطمئنة، ومحبوبة بجد. اقعدى، خدّى راحتك، ومافيش حاجة مستعجلة ى.</p>
+        </div>
+    </section>
+
+    <!-- 2 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢</span>
+            <span class="icon-box">🧘‍♀️</span>
+            <h2>خدي نفس</h2>
+            <p>خدى نفس عميق… مش محتاجه تسرعى، ولا تتعجلى على أى حاجة. الموقع كله معمول علشانك، تفتكرى فيه قد إيه وجودك ليه قيمة كبيرة، وقلبى سعيد بيكى. كل كلمة هنا زى حضن هادى ى.</p>
+        </div>
+    </section>
+
+    <!-- 3 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣</span>
+            <span class="icon-box">🛡️</span>
+            <h2>إنتِ أمان</h2>
+            <p>وجودك أمان… حتى وإنتى ساكتة أو مش قادرة تكلمى، أنا حاسس بيكى. أنتى الأمان اللى محتاجه قلبى. وحتى لو الدنيا اتلخبطت حوالينا، مجرد وجودك بيهدّى كل حاجة ى.</p>
+        </div>
+    </section>
+
+    <!-- 4 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٤</span>
+            <span class="icon-box">👁️</span>
+            <h2>أنا شايفك</h2>
+            <p>شايف كل حاجة فيكى، تعبك، مجهودك، ضحكتك، صمتك… كل التفاصيل الصغيرة اللى بتفرّح قلبى. بحس بيكى من غير ما تقولى كلمة واحدة، وبحس إنك أقوى وأجمل كل يوم ى.</p>
+        </div>
+    </section>
+
+    <!-- 5 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٥</span>
+            <span class="icon-box">✨</span>
+            <h2>إنتِ كفاية</h2>
+            <p>أنتى كفاية زى ما أنتى… مش محتاجة توضحى حاجة، ولا تثبتى أى حاجة لحد. وجودك بحد ذاته بيخلّى الدنيا أحلى، وقلبى مرتاح بيكى زى ما أنتى ى.</p>
+        </div>
+    </section>
+
+    <!-- 6 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٦</span>
+            <span class="icon-box">🤍</span>
+            <h2>الحب الهادي</h2>
+            <p>الحب بينا هادى… مش ضجيج وصوت عالى. مش محتاجين نتكلم كتير، مجرد وجودنا جنب بعض كفاية. ده الحب اللى بيثبت… اللى يدّى إحساس بالدفا من غير أى مجهود ى.</p>
+        </div>
+    </section>
+
+    <!-- 7 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٧</span>
+            <span class="icon-box">🎨</span>
+            <h2>خليكي على طبيعتك</h2>
+            <p>اضحكى وقت ما تحبى، ازعلى وقت ما تحبى، اسكُتى لو محتاجة. كل حالاتك محبوبة… كل تفاصيلك مقبولة. المكان ده معمول علشانك تبقى على طبيعتك من غير خوف أو ضغط ى.</p>
+        </div>
+    </section>
+
+    <!-- 8 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٨</span>
+            <span class="icon-box">📍</span>
+            <h2>أنا هنا</h2>
+            <p>أنا هنا… مش علشان أراقب، ولا أغير، ولا أفرض رأيى. أنا هنا علشان أشاركك يومك، شعورك، ومزاجك. حتى فى أصعب لحظاتك، أنا جنبك… بس ساكت… بس موجود ى.</p>
+        </div>
+    </section>
+
+    <!-- 9 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٩</span>
+            <span class="icon-box">🍃</span>
+            <h2>الطمأنينة</h2>
+            <p>الطمأنينة موجودة هنا… إنك تحسى إن فى حد حقيقى بيحبك، بيهتم بيكى، ومش هيسيبك لو حصل أى حاجة. ده إحساس ما ينقالش، بس بيتحس… وأنا عايزك تحسيه كل يوم ى.</p>
+        </div>
+    </section>
+
+    <!-- 10 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١٠</span>
+            <span class="icon-box">🔍</span>
+            <h2>التفاصيل</h2>
+            <p>بحب التفاصيل الصغيرة فيكى… الابتسامة اللى بتطلع فجأة، حركة شعرك، طريقة كلامك، كل حاجة بتخلّى قلبى يفرح. مش محتاج أى حاجة كبيرة… بس التفاصيل دى كفاية ى.</p>
+        </div>
+    </section>
+
+    <!-- 11 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١١</span>
+            <span class="icon-box">🧸</span>
+            <h2>الدلع</h2>
+            <p>الدلع معايا مش كلام… الدلع إحساس، حضن، كلمة حلوة من غير سبب، بس تحسى بيها حبّى ليكى. كل كلمة هنا هى عبارة عن حضن صغير ليكى ى.</p>
+        </div>
+    </section>
+
+    <!-- 12 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١٢</span>
+            <span class="icon-box">⛈️</span>
+            <h2>في الزعل</h2>
+            <p>لو زعلنا، ما تخافيش… الزعل مش نهاية، ولا دليل على بعدنا. ده بس تعبير عن إحساسنا ببعض… وبنرجع نضحك ونهدّى تانى… وبنكمّل الحب من غير ما نسيب حاجة تسيب أثر ى.</p>
+        </div>
+    </section>
+
+    <!-- 13 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١٣</span>
+            <span class="icon-box">🤫</span>
+            <h2>السكون</h2>
+            <p>أوقات السكوت أحن من أى كلام… السكوت اللى معاكِ مش وحشة… هو أمان. أعرف أفهمك بدون ما تتكلمى، وأعرف أهدّيكى من غير صوت ى.</p>
+        </div>
+    </section>
+
+    <!-- 14 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١٤</span>
+            <span class="icon-box">🤝</span>
+            <h2>الأمان</h2>
+            <p>الأمان ده شعور مش كلام… يعنى مهما حصل، أنتى عارفة إن فى حد موجود جنبك، مش هيمشى، ومش هيهملك. حتى لو الدنيا اتلخبطت، الأمان دايمًا موجود ى.</p>
+        </div>
+    </section>
+
+    <!-- 15 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١٥</span>
+            <span class="icon-box">⚡</span>
+            <h2>خفّة دمك</h2>
+            <p>ضحكتك الحلوة تلمع وسط أى تعب… ضحكتك بتعدّى على قلبى زى نور، وبتخلّى أى يوم صعب أبسط وأسهل. بحب كل لحظة ضحك معاكى ى.</p>
+        </div>
+    </section>
+
+    <!-- 16 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١٦</span>
+            <span class="icon-box">❤️</span>
+            <h2>قلبك</h2>
+            <p>قلبك طيب… حتى وأنتى بتحاولى تبانى قوية، أنا شايفه. كل نبضة فيه بتدل على حبك واهتمامك، وده بيسعدنى أكتر من أى حاجة تانية ى.</p>
+        </div>
+    </section>
+
+    <!-- 17 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١٧</span>
+            <span class="icon-box">🛌</span>
+            <h2>الراحة</h2>
+            <p>الراحة الحقيقية هى إنك تكونى على طبيعتك… من غير تمثيل، من غير خوف، من غير ضغط. المكان ده معموله علشانك تحسى بالراحة دى… كل يوم، كل ساعة ى.</p>
+        </div>
+    </section>
+
+    <!-- 18 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١٨</span>
+            <span class="icon-box">🌊</span>
+            <h2>الهدوء</h2>
+            <p>بحبك وأنتى هادية، وبحبك وأنتى متلخبطة… كل حالاتك جميلة… كل لحظة معاكى ليها معنى… وكل إحساس بيكى متسجل فى قلبى ى.</p>
+        </div>
+    </section>
+
+    <!-- 19 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">١٩</span>
+            <span class="icon-box">💎</span>
+            <h2>الأمانة</h2>
+            <p>أوعدك… مش هسيبك… مش هأذيكى… مش هألعب… دى أبسط حاجة أقدر أعملها… وأحس إنك محتاجة تعرفيها كل يوم ى.</p>
+        </div>
+    </section>
+
+    <!-- 20 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢٠</span>
+            <span class="icon-box">🫂</span>
+            <h2>حضن</h2>
+            <p>تخيّلى إن كل كلمة هنا حضن طويل… حضن يدفيكى… يحميكى… يطمن قلبك… من غير ما تنطقى أى كلمة ى.</p>
+        </div>
+    </section>
+
+    <!-- 21 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢١</span>
+            <span class="icon-box">🌙</span>
+            <h2>الليل</h2>
+            <p>الليل بيهدّى… وبيدّى فرصة إننا نفكّر فى بعض من غير أى ضوضاء. لو صحيتى بالليل أو شعرتى بالوحدة، افتكرى إن فى حد بيحبك… مستنيكى… وعايزك تحسى بالدفا ى.</p>
+        </div>
+    </section>
+
+    <!-- 22 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢٢</span>
+            <span class="icon-box">🥀</span>
+            <h2>التعب</h2>
+            <p>حتى وأنتى تعبانة، أنتى جميلة… وجودك كافى يخلّى أى يوم صعب أحلى. مافيش حاجة فيكى محتاجة تتغير… كل تعبك جميل… كل دموعك مقدرة… وكل مجهودك محسوب ى.</p>
+        </div>
+    </section>
+
+    <!-- 23 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢٣</span>
+            <span class="icon-box">🕊️</span>
+            <h2>الاطمئنان</h2>
+            <p>اطمئنى… مش مطلوب منكِ حاجة غير إنك تكونى بخير. اللى قلبى بيحسه ليكى مش محتاج كلام كتير… بس حاببك تعرفيه كل يوم… أنتى آمنة معايا ى.</p>
+        </div>
+    </section>
+
+    <!-- 24 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢٤</span>
+            <span class="icon-box">💬</span>
+            <h2>الكلام البسيط</h2>
+            <p>مش محتاجين كلام كبير… الكلام البسيط اللى بييجى من القلب كفاية… مجرد كلمة “مريم” كفاية… مجرد “أنا هنا” كفاية… كل ده يطمن قلبك ى.</p>
+        </div>
+    </section>
+
+    <!-- 25 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢٥</span>
+            <span class="icon-box">🌍</span>
+            <h2>المشاركة</h2>
+            <p>اللى بينا مش شخص واحد… إحنا الاتنين. كل يوم جديد بنعيشه سوا… فرحنا، تعبنا، ضحكنا… كل حاجة مشتركة… وكل لحظة محسوبة ى.</p>
+        </div>
+    </section>
+
+    <!-- 26 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢٦</span>
+            <span class="icon-box">🌱</span>
+            <h2>اللين</h2>
+            <p>القوة مش قسوة… القوة هى إننا نكون طيبين مع بعض… نفهم بعض… ونسند بعض من غير أى شروط… ده اللى بيميز الحب الحقيقى ى.</p>
+        </div>
+    </section>
+
+    <!-- 27 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢٧</span>
+            <span class="icon-box">♾️</span>
+            <h2>الاستمرار</h2>
+            <p>نكمّل على مهَل… من غير استعجال… من غير ضغط… الحب ده ثابت… موجود… مهما حصل… ومش محتاج أى سبب ى.</p>
+        </div>
+    </section>
+
+    <!-- 28 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢٨</span>
+            <span class="icon-box">🏹</span>
+            <h2>الاختيار</h2>
+            <p>اختيارك كان هادى… بس ثابت… مش اندفاع… مش لحظة. أنا اخترتك… وكل يوم اختيارى ليكى بيتأكد… ومفيش أى حاجة ممكن تغيّره ى.</p>
+        </div>
+    </section>
+
+    <!-- 29 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٢٩</span>
+            <span class="icon-box">⚓</span>
+            <h2>الثبات</h2>
+            <p>حتى لو الدنيا اتلخبطت… أنا ثابت… مكانك محفوظ… وجودك فى حياتى أمان… ومش هسيبك مهما حصل ى.</p>
+        </div>
+    </section>
+
+    <!-- 30 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣٠</span>
+            <span class="icon-box">💓</span>
+            <h2>الاهتمام</h2>
+            <p>أسأل، أطمن، أسمع… كل ده مش مجهود… ده شعور قلبى اللى بيقوللى أهتم بيكى… وأنتى تستاهلى كل ده وأكثر ى.</p>
+        </div>
+    </section>
+
+    <!-- 31 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣١</span>
+            <span class="icon-box">😂</span>
+            <h2>الضحكة</h2>
+            <p>لو ضحكتى وأنتى بتقرى الكلام ده… يبقى أنا نجحت… الضحكة دى بالنسبة لى أحلى حاجة فى اليوم… بتحلى أى لحظة صعبة… وبتخلى قلبى يفرح ى.</p>
+        </div>
+    </section>
+
+    <!-- 32 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣٢</span>
+            <span class="icon-box">⏳</span>
+            <h2>الوقت</h2>
+            <p>الوقت معاكى مش ضايع… كل ثانية معاكِ لها معنى… كل لحظة بنقضيها سوا تستاهل إنها تتسجل فى القلب… وكل يوم جديد فرصة جديدة للحب ى.</p>
+        </div>
+    </section>
+
+    <!-- 33 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣٣</span>
+            <span class="icon-box">💞</span>
+            <h2>القرب</h2>
+            <p>مش لازم نكون قريبين جغرافياً علشان نكون قريبين… القلب اللى بيحب ممكن يحس بيكى من بعيد… وده إحساس موجود… كل وقت… كل يوم ى.</p>
+        </div>
+    </section>
+
+    <!-- 34 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣٤</span>
+            <span class="icon-box">🌌</span>
+            <h2>المساحة</h2>
+            <p>خدى مساحتك… أنا موجود… ساكت… مستنيكى من غير أى ضغط… خدى وقتك… وخدى راحتك… وكل حاجة تمام ى.</p>
+        </div>
+    </section>
+
+    <!-- 35 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣٥</span>
+            <span class="icon-box">🏠</span>
+            <h2>الرجوع</h2>
+            <p>مهما بعدنا، الرجوع سهل… علشان النية صافية… علشان الحب الحقيقى دايمًا بيرجع… علشان قلبى اختارك… ومش هسيبك ى.</p>
+        </div>
+    </section>
+
+    <!-- 36 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣٦</span>
+            <span class="icon-box">🛡️</span>
+            <h2>الأمان تاني</h2>
+            <p>لو نسيتِ كل حاجة… افتكرى… أنتى فى أمان… فى حد بيحبك من قلبه… بيحميكى… ومش هيسيبك… مهما حصل… مهما تغيّر العالم حواليكى ى.</p>
+        </div>
+    </section>
+
+    <!-- 37 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣٧</span>
+            <span class="icon-box">🤲</span>
+            <h2>الامتنان</h2>
+            <p>أنا ممتن لكل ثانية معاكى… ممتن لكل كلمة حلوة… لكل ابتسامة… لكل حضن… ممتن إنك موجودة… وإن قلبى اختارك ى.</p>
+        </div>
+    </section>
+
+    <!-- 38 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣٨</span>
+            <span class="icon-box">🎈</span>
+            <h2>البساطة</h2>
+            <p>البساطة أحلى حاجة… حبنا بسيط… صادق… نقى… مش محتاج أى مجهود… مجرد وجودك كفاية… مجرد ابتسامتك كفاية ى.</p>
+        </div>
+    </section>
+
+    <!-- 39 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٣٩</span>
+            <span class="icon-box">🚪</span>
+            <h2>النهاية اللي مش نهاية</h2>
+            <p>المكان ده… ترجعيله فى أى وقت… حتى لو النهار طويل… أو الليل طويل… لو حسيتى بحاجة ناقصة… افتكرى هنا… وحسى بالدفا ى.</p>
+        </div>
+    </section>
+
+    <!-- 40 -->
+    <section>
+        <div class="romantic-card">
+            <span class="number-tag">٤٠</span>
+            <span class="icon-box">💖</span>
+            <h2>مريم</h2>
+            <p>اسمك… آخر سطر… وأول إحساس… دايمًا 💗 اسمك وسط الكلام كله… بيخلّى قلبى يفرح… ويطمّن… ويبتسم… وده كل اللى كنت عايز أوصلهولك ى.</p>
+        </div>
+    </section>
+
+    <footer class="text-center py-10 opacity-30 text-xs">
+        لكِ وحدكِ يا مريم ى
+    </footer>
+
+  <script>
+    function createFlower() {
+            const flowers = ['🌸', '🌹', '🌷', '✨', '💖'];
+            const flower = document.createElement('div');
+            flower.className = 'flower-falling';
+            flower.innerText = flowers[Math.floor(Math.random() * flowers.length)];
+            flower.style.left = Math.random() * 100 + 'vw';
+            flower.style.animationDuration = Math.random() * 2 + 3 + 's';
+            flower.style.opacity = Math.random();
+            document.body.appendChild(flower);
+            setTimeout(() => flower.remove(), 5000);
+        }
+        setInterval(createFlower, 300);
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.romantic-card').forEach(card => observer.observe(card));
+
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById("progress").style.width = scrolled + "%";
+        });
+  </script>
+</body>
+</html>
